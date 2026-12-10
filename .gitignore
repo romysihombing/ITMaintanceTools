@@ -1,0 +1,55 @@
+# Database, log & file runtime sensitif
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+*.log
+*.key
+.vault.key
+id_ed25519
+RustDeskUI/data.json
+.env
+config.yml
+cloud_url.txt
+tunnel_discovery.json
+screenshots/
+
+# Python & PyInstaller build
+__pycache__/
+*.pyc
+*.pyo
+*.spec
+build/
+dist/
+agent/build/
+agent/dist/
+agent/installer_stage/
+agent/*.bak
+it-care/build/
+it-care/dist/
+
+# Node / React / Vite build
+node_modules/
+dashboard/node_modules/
+dashboard/dist/
+dashboard/build/
+
+# Paket distribusi & biner besar (unggah lewat GitHub Releases)
+*.exe
+*.msi
+*.apk
+*.zip
+updates/
+server/updates/
+INSTALLER_CLIENT_PC/
+InstallerPC/
+UPDATE_FOR_SERVER/
+UpdateServer/
+TestPortable/
+sandbox_test/
+scratch/
+
+# Android / Gradle cache
+mobile-agent/.gradle/
+mobile-agent/**/build/
+mobile-agent/local.properties
